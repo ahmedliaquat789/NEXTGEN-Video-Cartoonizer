@@ -1,0 +1,4 @@
+src/Pages/VideoUpscaling/Backend/static/processed_videos/*.mp4 filter=lfs diff=lfs merge=lfs -text
+src/Pages/ImageUpscaling/Backend/weights/*.pth filter=lfs diff=lfs merge=lfs -text
+src/Pages/VideoUpscaling/Backend/weights/*.pth filter=lfs diff=lfs merge=lfs -text
+src/Pages/ImageUpscaling/Backend/static/processed_images/*.png filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,831 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css');
+@import 'Buttons';
+
+body{
+  font-family: EuclidCircularA,ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji; 
+  background-color: #55545436;
+}
+p{
+  font-size: 1.25rem;
+}
+
+
+.bg-lightgrey{
+    background-color: #f6f3f3;
+  }
+  .resources-dropdown{
+    background-color: rgb(247 247 248);
+
+    .resources-menues{
+      justify-content: center;
+      align-items: center;
+      width: 180px;
+      cursor: pointer;
+  
+      &:hover{
+        background-color: #ffffff;
+      }
+    }
+  }
+  .resources-dropdown-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    min-width: auto;
+    border-radius: 10px;
+    z-index: 1000;
+  }
+  
+  .resources-dropdown-container .d-flex {
+    flex-wrap: nowrap;
+  }
+  
+  .resources-menues {
+    min-width: 200px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .resources-dropdown-container img {
+    max-width: 50px;
+  }
+  
+  .navbar__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .PagePadding{
+    padding-top: 100px;
+  }
+  .mainHeading{
+    font-family: 'Bebas Neue', cursive;
+    font-size: 4rem;
+    padding-top: 0px;
+
+  }
+  .MakeCartoonVideos-btn{
+    border-radius: 999px;
+  }
+  .NumbersDiv{
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: #ffffff;
+   padding-bottom: 1px;
+   padding-left: 1px;
+  }
+  .DiscoverMoreSection{
+    border: 1px solid #e1e1e3;
+    border-radius: 15px;
+
+  }
+.cartoonMakerSection{
+  background-image: url('../images/bg-imgs/circles.svg');
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  background-size: cover;
+}
+.dropdown-btn-toggle::after{
+  vertical-align: 0.1em;
+}
+a{
+  color: black;
+  text-decoration: none;
+}
+
+.bg-img {
+  background: url("../images/bg-imgs/3d-portrait-people.jpg") no-repeat center center / cover;
+  height: 100vh;
+}
+
+.bg-img1 {
+  background: url("../images/bg-imgs/entering.jpg") no-repeat center center / cover;
+  height: 100vh;
+}
+
+.icAePO {
+  font-family: Inter, sans-serif;
+  font-size: 0.71875rem;
+  line-height: 0.75rem;
+  letter-spacing: 0.01em;
+  font-weight: 500;
+  color: rgb(165, 167, 173);
+  margin-top: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  width: 100%;
+}
+.icAePO::before, .icAePO::after {
+  content: "";
+  width: 100%;
+  height: 0.5rem;
+  border-bottom: 1px solid rgb(238, 238, 240);
+}
+.icAePO::before  {
+  margin-right: 16px;
+}
+.icAePO::after{
+  margin-left: 16px;
+}
+
+.card {
+  border-radius: 20px !important;
+  border: none;
+  box-shadow: rgba(25, 32, 51, 0.1) 0px 10px 40px;
+  padding: 2rem 1.5rem;
+
+  h2{
+    font-size: 45px;
+    font-weight: 500;
+  }
+  p{
+    font-size: 0.875rem;
+    color: var(--bs-secondary-color);
+  }
+}
+
+.small{
+  color: var(--bs-secondary-color);
+}
+.card-blog{
+  background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: rgba(25, 32, 51, 0.1) 0px 10px 40px;
+;
+}
+.card-blog-small{
+  background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: rgba(25, 32, 51, 0.1) 0px 5px 17px 2px;
+}
+.rounded-full{
+  border-radius: 999px;
+}
+.footer-small {
+  background-image: url("../images/bg-imgs/black_img.jpg");
+  background-repeat: repeat-x;
+  padding-top: 2.8rem;
+  padding-bottom: 2.7rem;
+}
+.footer-copyright.bg-black {
+  --bs-bg-opacity: 0.93;
+  background-color: rgba(var(--bs-black-rgb), var(--bs-bg-opacity)) !important;
+}
+.footer-copyright {
+  color: var(--bs-white);
+}
+.footer-copyright a {
+  color: var(--bs-white);
+}
+.AvatarImg{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.BlogBanner{
+  width: 100%;
+  max-width: 720px;
+  object-fit: cover;
+  border-radius: 10px;
+  max-width: 720px;
+}
+ 
+
+.btn-primary {
+  background: linear-gradient(to right, #5e94e4, #5e94e4) !important;
+  border-width: 0px !important;
+  border-radius: 100px !important;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #f6b11e, #f6b11e) !important;
+  transform: scale(1.05);
+}
+
+.main-card-section .video-section,
+.main-card-section .button-section {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.main-card-section .paragraph-section {
+  transition: opacity 0.3s ease;
+}
+
+.main-card-section:hover .image-section {
+  display: none;
+}
+
+.main-card-section:hover .video-container {
+  padding-top: 1.5rem;
+}
+
+.main-card-section:hover .video-section {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+  animation: fadeInUp 0.5s ease-in-out;
+}
+
+.main-card-section:hover .heading-section {
+  margin-top: 10px;
+}
+
+.main-card-section:hover .paragraph-section {
+  display: none;
+}
+
+.main-card-section:hover .button-section {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+  animation: fadeInUp 0.5s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  0% {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+.glow-on-hover {
+  width: 100%;
+  height: 47px;
+  border: none;
+  outline: none;
+  color: #fff;
+  background: #ffffff;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;  /* Raised to stay above glow effect */
+  border-radius: 10px;
+  font-size: 16px;
+  overflow: hidden;
+  transition: transform 0.3s;
+
+  /* Center text horizontally and vertically */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Continuous glow effect around the button */
+.glow-on-hover:before {
+  content: '';
+  background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
+  position: absolute;
+  top: 50%;  /* Positioning from center */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120%;  /* Cover a bit larger area to ensure full glow visibility */
+  height: 120%;
+  background-size: 400%;
+  z-index: -2;  /* Placed behind the button */
+  filter: blur(10px);  /* Increased blur to make glow spread */
+  border-radius: 10px;
+  animation: glowing 20s linear infinite;
+  opacity: 1;
+}
+
+/* Text animation */
+.glow-on-hover span {
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.glow-on-hover:active {
+  color: #000;
+}
+
+/* Loading effect */
+.glow-on-hover.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: loading 1.5s infinite;
+  z-index: 1;  /* Overlays on button */
+  border-radius: 10px;
+}
+
+@keyframes glowing {
+  0% { background-position: 0 0; }
+  50% { background-position: 400% 0; }
+  100% { background-position: 0 0; }
+}
+
+/* Sliding loading animation */
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+.footer {
+    width: 100%;
+    background-color: #000000;
+    padding: 5px 0; /* Further reduced padding */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.footer-logo {
+    font-size: 180px; /* Slightly smaller font size */
+    font-family: 'Bebas Neue', cursive;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+    letter-spacing: 5px;
+    line-height: 1;
+    margin-bottom: -50px; 
+}
+
+$bgColor: rgb(255, 0, 0);
+$textHoverColor: white;
+$debug: false;
+
+
+
+/*cartoon button*/
+@font-face {
+  font-family: "bw";
+  src: url("https://robindelaporte.fr/codepen/play/BwModelicaSS01-ExtraBold.woff") format("woff");
+}
+// body {
+//   margin: 0;
+//   height: 100vh;
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   background-color: #e9f5ff;
+// }
+.modal.show {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Black background with 50% opacity */
+}
+
+.modal-dialog {
+  margin: 0;
+}
+
+
+.custom-button {
+  font-family: "bw";
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+  font-size: 1.2rem; /* Adjusted font size */
+  color: #fff; /* Ensure text color is white */
+  background-color: #acc7ed;
+  border-radius: 10rem;
+  padding: 1rem 3rem 1rem;
+  transform-style: preserve-3d;
+  transition: all 0.6s ease;
+  text-align: center;
+  z-index: 10; /* Ensure button text stays on top */
+}
+
+.custom-button span {
+  position: relative;
+  opacity: 1; /* Ensure span is visible */
+}
+
+.custom-button::after {
+  content: "";
+  background: linear-gradient(56deg, #61dafb 0%, #d6cbf6 46%, #f2056f 100%);
+  width: 80%;
+  height: 20%;
+  position: absolute;
+  bottom: -4px;
+  left: 10%;
+  opacity: 0;
+  filter: blur(15px);
+  border-radius: 10rem;
+  transform: translateZ(-1px);
+  transition: opacity 0.6s ease;
+  z-index: -1; /* Ensure pseudo-elements stay behind the button */
+}
+
+.custom-button::before {
+  content: "";
+  background: linear-gradient(56deg, #61dafb 0%, #d6cbf6 46%, #f2056f 100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  border-radius: 10rem;
+  transition: opacity 0.4s ease;
+  z-index: -1; /* Ensure pseudo-elements stay behind the button */
+}
+
+.custom-button:hover {
+  transition: all 0.6s ease;
+  transform: scale(1.35);
+  transform-origin: center;
+  color: #fff; /* Ensure text color stays white on hover */
+}
+
+.custom-button:hover::after {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+.custom-button:hover::before {
+  opacity: 1;
+  transition: opacity 0.6s linear;
+}
+/** Button Code **/
+
+.socialbutton {
+  width: 69px;
+  height: 69px;
+  line-height: 68px;
+  display: block;
+  position: relative;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  text-align: center;
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+  z-index: 10;
+  color: #ffffff;
+}
+
+.socialbutton:hover {
+  color: #ffffff;
+}
+
+.socialbutton:after {
+    position: absolute !important;
+  content: "";
+  width: 50px;
+  height: 50px;
+  display: block;
+  position: relative;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+  right: 8px;
+  top: 8px;
+  background-color: #51bbec;
+  visibility: hidden;
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=0);
+  opacity: 0;
+  -moz-transition: all 0.4s ease;
+  -o-transition: all 0.4s ease;
+  -webkit-transition: all 0.4s ease;
+  transition: all 0.4s ease;
+  opacity: 1\9;
+  visibility: visible\9;
+  display: none\9;
+  -moz-transform: scale(0.5, 0.5);
+  -ms-transform: scale(0.5, 0.5);
+  -webkit-transform: scale(0.5, 0.5);
+  transform: scale(0.5, 0.5);
+  z-index: -1;
+  -moz-transition: all 0.2s ease;
+  -o-transition: all 0.2s ease;
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+
+.socialbutton:hover:after {
+  visibility: visible;
+  filter: progid:DXImageTransform.Microsoft.Alpha(enabled=false);
+  opacity: 1;
+  display: block\9;
+  -moz-transform: scale(1, 1);
+  -ms-transform: scale(1, 1);
+  -webkit-transform: scale(1, 1);
+  transform: scale(1, 1);
+}
+.image-container {
+  background-color: #f0f0f0; /* Background color for contrast */
+  padding: 10px; /* Reduced padding around the image */
+  border-radius: 15px; /* Rounds the container corners */
+  width: 400px; /* Sets the container width */
+  margin: 0 auto; /* Centers the container */
+}
+
+.custom-image {
+  width: 80%; /* Adjust the width to make it smaller */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 10px; /* Rounds the image corners */
+  display: block;
+  margin-top: 20px; /* Moves the image a little bit lower */
+  margin-left: auto; /* Center image horizontally */
+  margin-right: auto; /* Center image horizontally */
+}
+.image2{
+
+  width: 80%; /* Adjust the width to make it smaller */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 10px; /* Rounds the image corners */
+  display: block;
+  margin-top: 200px; /* Moves the image a little bit lower */
+  margin-left: auto; /* Center image horizontally */
+  margin-right: auto; /* Center image horizontally */
+
+}
+
+
+
+// navbar 
+
+/* General Styles */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+  background-color: transparent;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 20;
+  height: 80px;
+  transition: all 0.2s ease;
+ }
+
+.navbar--collapsed {
+  height: 60px !important;
+  padding: 0.5rem 1rem !important;
+  width: 20%;
+  background-color: transparent !important;
+}
+
+
+/* Hide links and actions when navbar is collapsed */
+.navbar--collapsed .navbar__links,
+.navbar--collapsed .navbar__actions {
+  display: none !important;
+  
+}
+
+
+/* Plus Icon Styles */
+.navbar__plus-icon {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-left: auto; /* Push to the right */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; /* Show pointer cursor on hover */
+  transition: transform 0.1s ease-out; /* Smooth scaling effect */
+}
+
+/* Hover effect for Plus Icon */
+.navbar__plus-icon:hover {
+  transform: scale(1.2); /* Slightly enlarge the icon */
+}
+
+
+
+/* When expanded, hide the plus icon */
+/* .navbar--expanded .navbar {
+  display: flex;
+} */
+
+/* Navbar container */
+.navbar__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color:#ffffff64;
+  border-radius: 40px;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 1200px;
+}
+
+.navbar__logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+
+/* Other Styles (unchanged) */
+.navbar__links {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+}
+
+.navbar__actions {
+  display: flex;
+}
+
+.navbar__login, .navbar__signup {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.navbar__login {
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.navbar__signup {
+  color: white;
+  background-color: #000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.chatbot-toggle-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ee6e6e;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.chatbot-container {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  max-height: 400px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.chatbot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #ee6e6e;
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.chatbot-message {
+  margin-bottom: 10px;
+  display: flex;
+}
+
+.chatbot-message.user {
+  justify-content: flex-end;
+}
+
+.chatbot-message.bot {
+  justify-content: flex-start;
+}
+
+.chatbot-message p {
+  padding: 8px 12px;
+  border-radius: 16px;
+  max-width: 70%;
+}
+
+.chatbot-message.user p {
+  background-color: #ee6e6e;
+  color: white;
+}
+
+.chatbot-message.bot p {
+  background-color: #ddd;
+  color: black;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: none;
+  border-top: 1px solid #ddd;
+  border-radius: 0 0 8px 8px;
+  width: 100%;
+}
+
+button {
+  padding: 10px;
+  background-color: #ee6e6e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

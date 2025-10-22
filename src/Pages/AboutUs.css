@@ -1,0 +1,171 @@
+:root {
+    --neon-blue: #00f3ff;
+    --neon-purple: #8a2be2;
+    --neon-pink: #ff1493;
+}
+
+/* For the Vision and Mission section */
+.contactus-bg.custom-div1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+
+.contactus-bg.custom-div1 .col-lg-5 {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.contactus-bg.custom-div1 .col-lg-7 {
+    flex: 2;
+    padding-left: 20px;
+}
+
+/* For the image styling */
+.object-fit-cover {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Ensure the image stays responsive */
+.contactus-bg.custom-div1 img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* For the Team Support section */
+.contactus-bg.custom-div {
+    padding: 50px 0;
+}
+
+/* Style for the images inside the contact cards */
+.contact-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease-in-out;
+    position: relative;
+    z-index: 2;
+}
+
+/* Style for the card with neon effect */
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: none;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.contact-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+        from 0deg,
+        var(--neon-blue),
+        var(--neon-purple),
+        var(--neon-pink),
+        var(--neon-blue)
+    );
+    z-index: -1;
+    opacity: 0.3;
+    animation: rotate 5s linear infinite;
+}
+
+.contact-card::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    z-index: 0;
+}
+
+/* Card hover effects */
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 
+        0 0 20px rgba(0, 243, 255, 0.3),
+        0 0 40px rgba(138, 43, 226, 0.2),
+        0 0 60px rgba(255, 20, 147, 0.1);
+}
+
+.contact-card:hover::before {
+    opacity: 0.5;
+}
+
+/* Card content styling */
+.card-body {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.card-subtitle {
+    color: var(--neon-blue);
+    font-weight: bold;
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.5);
+}
+
+.card-text {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.contact-card:hover .card-text {
+    color: var(--neon-pink);
+}
+
+/* Animation for rotating gradient */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact-card {
+        margin-bottom: 2rem;
+    }
+    
+    .contact-card:hover {
+        transform: translateY(-5px);
+    }
+}
+
+/* Optional: Add glass morphism effect to the container */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Dark theme optimization */
+@media (prefers-color-scheme: dark) {
+    .contact-card::after {
+        background: rgba(0, 0, 0, 0.7);
+    }
+    
+    .card-text {
+        color: rgba(255, 255, 255, 0.9);
+    }
+}
